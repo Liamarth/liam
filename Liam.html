@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Liam's Life</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            color: #C4A1CF;
+            animation: fadeDown 1.2s ease;
+        }
+
+        h2 {
+            color: #C4A1CF;
+            margin-top: 50px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        p {
+            color: #A681B3;
+            font-size: 18px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: slideUp 1s ease forwards;
+        }
+
+        .card {
+            border: 1px solid #333;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px auto;
+            max-width: 700px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 20px #C4A1CF55;
+        }
+
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Liam's Life</h1>
+    <div class="card">
+        <h2>About me</h2>
+        <p>Hey there, my name is Liam Marth, I am currently 15 years old and I live in Elbigenalp, Austria. I have a brother called Noel and a girlfriend called Jasmin. My best friend is calles Samuel.</p>
+    </div>
+
+    <div class="card">
+        <h2>My hobbys</h2>
+        <p>My hobbys are programming(because I made everything around here), boxing and 3D Printing. When I was younger, I also really liked drawing, but I lost interest.</p>
+    </div>
+
+    <div class="card">
+        <h2>Education</h2>
+        <p>When I was 6 years old, i visited the "Volksschule" in Elbigenalp. After 4 years, I switched to the middle school. After that, I went to the "HTL Anichstraﬂe" in Innsbruck for 2 Months, but I didn't really like it there so I came to Fulpmes where i visit school till today.</p>
+    </div>
+
+    <div class="card">
+        <h2>Conclusion</h2>
+        <p>I am currently very happy with my life, because I have a girlfriend, good friends, a great family, goot grades and very interesting hobbys. I hope you visit some other websites from me, see you soon!</p>
+    </div>
+
+
+</body>
+</html>
